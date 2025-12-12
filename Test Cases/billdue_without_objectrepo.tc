@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>billdue_without_objectrepo</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>69818650-6bcb-4c91-a076-90e66c49ddd1</testCaseGuid>
+</TestCaseEntity>

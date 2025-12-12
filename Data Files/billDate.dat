@@ -1,22 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <DataFileEntity>
    <description></description>
-   <name>ListUser</name>
+   <name>billDate</name>
    <tag></tag>
+   <connectionProperties/>
    <containsHeaders>true</containsHeaders>
    <csvSeperator></csvSeperator>
-   <dataFileGUID>7cf60989-4463-4279-88de-0a34392e9781</dataFileGUID>
-   <dataSourceUrl>Data Files/ListUser.xlsx</dataSourceUrl>
+   <dataFileGUID>19e0e051-d04c-4ade-bb9b-41f75330b459</dataFileGUID>
+   <dataSourceUrl>Data Files/billDueDate.xlsx</dataSourceUrl>
    <driver>ExcelFile</driver>
    <isInternalPath>true</isInternalPath>
-   <properties>
-      <entry>
-         <key>readAsString</key>
-         <value>false</value>
-      </entry>
-   </properties>
    <query></query>
    <secureUserAccount>false</secureUserAccount>
-   <sheetName>Sheet1</sheetName>
+   <sheetName>billDue</sheetName>
    <usingGlobalDBSetting>false</usingGlobalDBSetting>
 </DataFileEntity>
