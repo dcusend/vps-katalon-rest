@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>MissingPhoneNumberError</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8a4e5ef5-e0a1-44f7-84ad-47b2a1958328</testCaseGuid>
+</TestCaseEntity>

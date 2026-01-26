@@ -12,7 +12,7 @@
    <followRedirects>true</followRedirects>
    <httpBody></httpBody>
    <httpBodyContent>{
-  &quot;text&quot;: &quot;{\n   \&quot;applicationID\&quot; : \&quot;${appID}\&quot;,\n   \&quot;customerID\&quot; : \&quot;${custID}\&quot;,\n   \&quot;clientAccountNumber\&quot; : \&quot;${canNum}\&quot;,\n   \&quot;lookup1\&quot; : \&quot;${lookup1}\&quot;,\n   \&quot;lookup2\&quot; : \&quot;${lookup2}\&quot;,\n   \&quot;lookup3\&quot; : \&quot;${lookup3}\&quot;,\n   \&quot;phoneNumber\&quot; : \&quot;${phnNumber}\&quot;,\n   \&quot;email\&quot; : \&quot;${email}\&quot;,\n   \&quot;amount\&quot; : \&quot;${amount}\&quot;\n}&quot;,
+  &quot;text&quot;: &quot;{\n  \&quot;applicationID\&quot;: \&quot;${applicationID}\&quot;,\n  \&quot;customerID\&quot;: \&quot;${customerID}\&quot;,\n  \&quot;phoneNumber\&quot;: \&quot;${phoneNumber}\&quot;,\n  \&quot;amount\&quot;: \&quot;${amount}\&quot;,\n  \&quot;clientAccountNumber\&quot;: \&quot;${clientAccountNumber}\&quot;,\n  \&quot;isBillLookup\&quot;: \&quot;${isBillLookup}\&quot;,\n  \&quot;lookup1\&quot;: \&quot;${lookup1}\&quot;,\n  \&quot;lookup2\&quot;: \&quot;${lookup2}\&quot;,\n  \&quot;lookup3\&quot;: \&quot;${lookup3}\&quot;,\n  \&quot;email\&quot;: \&quot;${email}\&quot;,\n  \&quot;address\&quot;: {\n    \&quot;line1\&quot;: \&quot;${line1}\&quot;,\n    \&quot;line2\&quot;: \&quot;${line2}\&quot;,\n    \&quot;city\&quot;: \&quot;${city}\&quot;,\n    \&quot;state\&quot;: \&quot;${state}\&quot;,\n    \&quot;postalCode\&quot;: \&quot;${postalCode}\&quot;\n    },\n    \&quot;userDefinedData\&quot;: {\n        \&quot;udf1\&quot;: \&quot;${udf1}\&quot;,\n        \&quot;udf2\&quot;: \&quot;${udf2}\&quot;,\n        \&quot;udf3\&quot;: \&quot;${udf3}\&quot;,\n        \&quot;udf4\&quot;: \&quot;${udf4}\&quot;,\n        \&quot;udf5\&quot;: \&quot;${udf5}\&quot;,\n        \&quot;udf6\&quot;: \&quot;${udf6}\&quot;,\n        \&quot;udf7\&quot;: \&quot;${udf7}\&quot;,\n        \&quot;udf8\&quot;: \&quot;${udf8}\&quot;,\n        \&quot;udf9\&quot;: \&quot;${udf9}\&quot;,\n        \&quot;udf10\&quot;: \&quot;${udf10}\&quot;\n    }\n}&quot;,
   &quot;contentType&quot;: &quot;application/json&quot;,
   &quot;charset&quot;: &quot;UTF-8&quot;
 }</httpBodyContent>
@@ -38,7 +38,7 @@
    <migratedVersion>5.4.1</migratedVersion>
    <path></path>
    <restRequestMethod>POST</restRequestMethod>
-   <restUrl>https://qa.velocitypayment.com/vtps/rest/texttopay</restUrl>
+   <restUrl>https://qa.velocitypayment.com/integration/rest/texttopay</restUrl>
    <serviceType>RESTful</serviceType>
    <soapBody></soapBody>
    <soapHeader></soapHeader>
@@ -52,21 +52,21 @@
       <description></description>
       <id>1a0799d8-dfff-4017-823c-daa5db14fd51</id>
       <masked>false</masked>
-      <name>appID</name>
+      <name>applicationID</name>
    </variables>
    <variables>
       <defaultValue>''</defaultValue>
       <description></description>
       <id>c03f37b1-2b5e-4c1b-8d42-919873ef01d9</id>
       <masked>false</masked>
-      <name>custID</name>
+      <name>customerID</name>
    </variables>
    <variables>
       <defaultValue>''</defaultValue>
       <description></description>
       <id>7d0795d2-f69e-4758-9110-eba4626a839a</id>
       <masked>false</masked>
-      <name>canNum</name>
+      <name>clientAccountNumber</name>
    </variables>
    <variables>
       <defaultValue>''</defaultValue>
@@ -106,9 +106,114 @@
    <variables>
       <defaultValue>''</defaultValue>
       <description></description>
-      <id>333197e4-0d9f-4ca0-87ba-042993fa8837</id>
+      <id>5b1876ec-b3a8-46fe-ba76-6b254ed8998f</id>
       <masked>false</masked>
-      <name>variable</name>
+      <name>line1</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>613449b3-3880-433c-a12f-e6607ea3acfb</id>
+      <masked>false</masked>
+      <name>line2</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>af8f9782-d0f4-4b10-94e5-f88a01f55de5</id>
+      <masked>false</masked>
+      <name>city</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>1f5b8a52-4384-4317-a946-f8d25597ad3b</id>
+      <masked>false</masked>
+      <name>state</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e3a40eed-1225-4a78-b024-1628f969ff24</id>
+      <masked>false</masked>
+      <name>postalCode</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>967a01f7-0340-4331-8b26-8aa74896d829</id>
+      <masked>false</masked>
+      <name>udf1</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>c35504ab-19fd-4c40-b544-7fb638769f88</id>
+      <masked>false</masked>
+      <name>udf2</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>807de667-fda9-4e48-8e87-6dd8d0d8674e</id>
+      <masked>false</masked>
+      <name>udf3</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>a635dfa3-e13f-428b-9530-2e333f2fcfa3</id>
+      <masked>false</masked>
+      <name>udf4</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>c6a0cd22-c835-4838-80e0-257ce919f275</id>
+      <masked>false</masked>
+      <name>udf5</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>94c3dd24-85fb-4aa2-9532-130b886f4226</id>
+      <masked>false</masked>
+      <name>udf6</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>6abb2f75-c07d-40e2-9979-bb677adff13a</id>
+      <masked>false</masked>
+      <name>udf7</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>5711b18b-0a3a-4906-9992-5907d1ea90a0</id>
+      <masked>false</masked>
+      <name>udf8</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>ad2d50f5-a436-4093-b9bc-37612b4e5103</id>
+      <masked>false</masked>
+      <name>udf9</name>
+   </variables>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>311a1d70-4d73-4555-ad0e-29539762ab71</id>
+      <masked>false</masked>
+      <name>udf10</name>
+   </variables>
+   <variables>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>703f627f-c97f-447c-9f84-9831b6320ec1</id>
+      <masked>false</masked>
+      <name>isBillLookup</name>
    </variables>
    <verificationScript>import static org.assertj.core.api.Assertions.*
 

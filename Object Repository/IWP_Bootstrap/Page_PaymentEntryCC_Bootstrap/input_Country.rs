@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Country</name>
+   <tag></tag>
+   <elementGuidId>8e5ae891-484a-4c9a-802c-98ac936f22f7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@id='userDefined2']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#userDefined2</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@name = 'billingCountry&#xd;
+']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>billingCountry&#xd;
+</value>
+      <webElementGuid>73ba2f75-d3fc-4b30-b5d9-c1b3e59790d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>billing-country-input</value>
+      <webElementGuid>75678986-0c07-44ef-8d82-aae2700a381f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>Country</value>
+      <webElementGuid>d1d73de8-636f-4528-ad9d-c661982c825a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@id='userDefined2']</value>
+      <webElementGuid>796de0a9-c099-463e-9cae-73500d8bd82b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='udfcontent']/div/div[2]/div/input</value>
+      <webElementGuid>9bc9f854-5979-4eac-80b6-68729691e198</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/div/div[2]/div/input</value>
+      <webElementGuid>9b535c4b-e8b8-4c17-88af-96559b31a7c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'userDefined2' and @id = 'userDefined2' and @alt = 'UDF2 Label']</value>
+      <webElementGuid>2ed615da-469f-4e5a-ad81-bfe5df31c2f9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

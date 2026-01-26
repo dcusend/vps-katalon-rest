@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>createretrieve_disableretrieve_storedpaymentmethod</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>05d30582-ebf3-44dd-8dfa-fe7ea0aa82b4</testCaseGuid>
+</TestCaseEntity>

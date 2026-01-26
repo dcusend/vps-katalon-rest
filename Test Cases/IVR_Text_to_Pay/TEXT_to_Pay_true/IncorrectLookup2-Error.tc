@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>IncorrectLookup2-Error</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6b7d01ea-24d4-4f19-99e7-4365d72888b6</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ivr_text_to_pay_false</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2846a30-b363-4807-a7f1-0283233e9cb3</testCaseGuid>
+</TestCaseEntity>
